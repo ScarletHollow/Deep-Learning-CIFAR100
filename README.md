@@ -32,6 +32,8 @@ src/
   conditional_gan.py     # Script export of the generative notebook
 figures/
   *.png                  # Selected architecture diagrams and generated samples
+report/
+  deep-learning-report.pdf
 ```
 
 ## Example Figures
@@ -56,7 +58,7 @@ Create an environment with PyTorch and torchvision installed, then install the s
 pip install -r requirements.txt
 ```
 
-The notebooks and scripts use `torchvision.datasets.CIFAR100(..., download=True)`, so CIFAR-100 is downloaded locally when run. The full dataset, generated image folders, training checkpoints, lecture material, submission zip, and original non-redacted report are intentionally excluded from this public version.
+The notebooks and scripts use `torchvision.datasets.CIFAR100(..., download=True)`, so CIFAR-100 is downloaded locally when run. The full dataset, generated image folders, training checkpoints, lecture material, assignment brief, and submission zip are intentionally excluded from this public version.
 
 ## Notes
 
