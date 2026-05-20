@@ -5,7 +5,7 @@ Public portfolio version of a Deep Learning coursework project on CIFAR-100. The
 - A compact image classifier with fewer than 100,000 trainable parameters.
 - A class-conditional GAN with fewer than 1,000,000 trainable parameters.
 
-The work received 82/100 in COMP3547 Deep Learning.
+Coursework mark: 82/100.
 
 ## Results
 
