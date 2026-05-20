@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Datasets and generated outputs
+data/
+cifar-100-python/
+cifar-100-python.tar.gz
+real_images/
+generated_images/
+
+# Model artifacts
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# Coursework/private artifacts
+gbwb58.zip
+report.pdf
+Deep Learning Coursework.pdf
+Lecture/
+
+# OS/editor
+.DS_Store
+Thumbs.db
